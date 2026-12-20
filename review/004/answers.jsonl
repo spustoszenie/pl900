@@ -1,0 +1,75 @@
+{"id": "B1", "answer": "C", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Power Pages: Building Websites", "confidence": "high", "note": ""}
+{"id": "B2", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Power Apps: Building Applications", "confidence": "high", "note": ""}
+{"id": "B3", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Power Automate: Automating Processes", "confidence": "high", "note": ""}
+{"id": "B4", "answer": "D", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Microsoft Dataverse: Organizing Business Data", "confidence": "high", "note": ""}
+{"id": "B5", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Connectors: Integrating Services and Data", "confidence": "high", "note": ""}
+{"id": "B6", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Connectors: Integrating Services and Data", "confidence": "high", "note": ""}
+{"id": "B7", "answer": "C", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Connectors: Integrating Services and Data", "confidence": "high", "note": ""}
+{"id": "B8", "answer": "D", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Copilot and Generative AI in Power Platform", "confidence": "high", "note": ""}
+{"id": "B9", "answer": "C", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Copilot Studio: Creating Agents", "confidence": "high", "note": ""}
+{"id": "B10", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#What Power Platform Is", "confidence": "high", "note": ""}
+{"id": "B11", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Power Pages: Building Websites", "confidence": "high", "note": ""}
+{"id": "B12", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Connectors: Integrating Services and Data", "confidence": "high", "note": ""}
+{"id": "B13", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Copilot and Generative AI in Power Platform", "confidence": "high", "note": ""}
+{"id": "B14", "answer": "Power Pages | Power Automate | Copilot Studio", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Putting It Together", "confidence": "high", "note": ""}
+{"id": "B15", "answer": "standard | premium | custom", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Connectors: Integrating Services and Data", "confidence": "high", "note": ""}
+{"id": "B16", "answer": "Automated cloud flow | Scheduled cloud flow | Desktop flow", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Power Automate: Automating Processes", "confidence": "high", "note": ""}
+{"id": "B17", "answer": "A,C", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Copilot and Generative AI in Power Platform", "confidence": "high", "note": "Stem says 'describe an app', while option C builds an agent."}
+{"id": "B18", "answer": "B,E", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Copilot Studio: Creating Agents", "confidence": "high", "note": ""}
+{"id": "B19", "answer": "Product | Shared capability | Product | Shared capability", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#What Power Platform Is", "confidence": "high", "note": ""}
+{"id": "B20", "answer": "Prebuilt connector | Custom connector | On-premises data gateway | Premium license", "basis": "module", "where": "review/004/modules/PL-900_Day1_Study_Material_Solution.md#Connectors: Integrating Services and Data", "confidence": "high", "note": ""}
+{"id": "B21", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Traditional Databases and Dataverse", "confidence": "high", "note": ""}
+{"id": "B22", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Traditional Databases and Dataverse", "confidence": "high", "note": ""}
+{"id": "B23", "answer": "D", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Tables", "confidence": "high", "note": ""}
+{"id": "B24", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Tables", "confidence": "high", "note": ""}
+{"id": "B25", "answer": "C", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Tables", "confidence": "high", "note": ""}
+{"id": "B26", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Relationships", "confidence": "high", "note": ""}
+{"id": "B27", "answer": "D", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Relationships", "confidence": "high", "note": ""}
+{"id": "B28", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Relationships", "confidence": "high", "note": ""}
+{"id": "B29", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Forms and Views", "confidence": "high", "note": ""}
+{"id": "B30", "answer": "D", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Forms and Views", "confidence": "high", "note": ""}
+{"id": "B31", "answer": "C", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Forms and Views", "confidence": "high", "note": ""}
+{"id": "B32", "answer": "C", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Business Logic in Dataverse", "confidence": "high", "note": ""}
+{"id": "B33", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Business Logic in Dataverse", "confidence": "high", "note": ""}
+{"id": "B34", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Traditional Databases and Dataverse", "confidence": "high", "note": ""}
+{"id": "B35", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Columns", "confidence": "high", "note": ""}
+{"id": "B36", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Relationships", "confidence": "high", "note": ""}
+{"id": "B37", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Forms and Views", "confidence": "high", "note": ""}
+{"id": "B38", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Using AI to Create and Edit Tables", "confidence": "high", "note": ""}
+{"id": "B39", "answer": "Elastic | Activity | Virtual", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Tables", "confidence": "high", "note": ""}
+{"id": "B40", "answer": "Business rule | Formula column | Business process flow", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Business Logic in Dataverse", "confidence": "high", "note": ""}
+{"id": "B41", "answer": "Main | Card", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Forms and Views", "confidence": "high", "note": ""}
+{"id": "B42", "answer": "Excel | formula columns", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Power Fx", "confidence": "high", "note": ""}
+{"id": "B43", "answer": "A,C", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Business Logic in Dataverse", "confidence": "high", "note": ""}
+{"id": "B44", "answer": "B,E", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Tables", "confidence": "high", "note": ""}
+{"id": "B45", "answer": "B,D", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Relationships", "confidence": "high", "note": ""}
+{"id": "B46", "answer": "Describe the data the table should hold | Review the proposed columns, data types and sample rows | Refine the draft with follow-up prompts | Save the table", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Using AI to Create and Edit Tables", "confidence": "high", "note": ""}
+{"id": "B47", "answer": "User or team owned | Organization owned | Activity | Virtual", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Tables", "confidence": "high", "note": ""}
+{"id": "B48", "answer": "Public view | Personal view | Lookup view | Associated view", "basis": "module", "where": "review/004/modules/PL-900_Day2_Study_Material_Solution.md#Forms and Views", "confidence": "high", "note": ""}
+{"id": "B49", "answer": "D", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Environments", "confidence": "high", "note": ""}
+{"id": "B50", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Environments", "confidence": "high", "note": ""}
+{"id": "B51", "answer": "C", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Environments", "confidence": "high", "note": ""}
+{"id": "B52", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Security roles", "confidence": "high", "note": ""}
+{"id": "B53", "answer": "D", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Security roles", "confidence": "high", "note": ""}
+{"id": "B54", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Security roles", "confidence": "high", "note": ""}
+{"id": "B55", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Record and column access", "confidence": "high", "note": ""}
+{"id": "B56", "answer": "D", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Record and column access", "confidence": "high", "note": ""}
+{"id": "B57", "answer": "C", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Data Policies", "confidence": "high", "note": ""}
+{"id": "B58", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Data Policies", "confidence": "high", "note": "Stem says 'An environment admin' in an environment with Dataverse, whereas Module 3 notes System Administrator is required when Dataverse is present."}
+{"id": "B59", "answer": "B", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Data privacy", "confidence": "high", "note": ""}
+{"id": "B60", "answer": "A", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Application Lifecycle Management with Pipelines", "confidence": "high", "note": ""}
+{"id": "B61", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Environments", "confidence": "high", "note": ""}
+{"id": "B62", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Business units and teams", "confidence": "high", "note": ""}
+{"id": "B63", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Business units and teams", "confidence": "high", "note": ""}
+{"id": "B64", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Data Policies", "confidence": "high", "note": ""}
+{"id": "B65", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Accessibility", "confidence": "high", "note": ""}
+{"id": "B66", "answer": "Yes,Yes,No", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Application Lifecycle Management with Pipelines", "confidence": "high", "note": ""}
+{"id": "B67", "answer": "Trial | Developer | Default", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Environments", "confidence": "high", "note": ""}
+{"id": "B68", "answer": "Assign | Share | Append", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Security roles", "confidence": "high", "note": ""}
+{"id": "B69", "answer": "Monitor in the admin center | Dataverse analytics | Security overview", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Monitoring and Analytics", "confidence": "high", "note": ""}
+{"id": "B70", "answer": "an unmanaged solution | a managed solution", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Application Lifecycle Management with Pipelines", "confidence": "high", "note": ""}
+{"id": "B71", "answer": "B,C", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Monitoring and Analytics", "confidence": "high", "note": ""}
+{"id": "B72", "answer": "A,C", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Environments", "confidence": "high", "note": ""}
+{"id": "B73", "answer": "A,B", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Data privacy", "confidence": "high", "note": ""}
+{"id": "B74", "answer": "The maker changes the unmanaged solution in development | The maker starts the deployment | The managed solution is deployed to test | After approval, the same solution is deployed to production", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#Application Lifecycle Management with Pipelines", "confidence": "high", "note": ""}
+{"id": "B75", "answer": "Microsoft Entra ID authentication | License | Environment | Security role | Column-level security", "basis": "module", "where": "review/004/modules/PL-900_Day3_Study_Material_Solution.md#The Power Platform Security Model", "confidence": "high", "note": ""}
