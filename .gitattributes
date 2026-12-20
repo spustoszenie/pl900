@@ -1,0 +1,9 @@
+# Same line endings for Windows (Antigravity VM) and Linux (cloud sessions)
+* text=auto eol=lf
+
+*.pdf  binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+*.png  binary
+*.jpg  binary
