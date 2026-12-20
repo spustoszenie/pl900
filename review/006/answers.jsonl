@@ -1,0 +1,55 @@
+{"id": "B186", "answer": "C", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Use Cases for Agents", "confidence": "high", "note": ""}
+{"id": "B187", "answer": "D", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Use Cases for Agents", "confidence": "high", "note": ""}
+{"id": "B188", "answer": "B", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#What an Agent Is", "confidence": "high", "note": ""}
+{"id": "B189", "answer": "A", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#What an Agent Is", "confidence": "high", "note": ""}
+{"id": "B190", "answer": "D", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#What an Agent Is", "confidence": "high", "note": "Also discussed under Tools, Including MCP Servers."}
+{"id": "B191", "answer": "B", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Knowledge Sources", "confidence": "high", "note": ""}
+{"id": "B192", "answer": "A", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#MCP servers", "confidence": "high", "note": "Stated in the Exam Trap under MCP servers."}
+{"id": "B193", "answer": "C", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Tools, Including MCP Servers", "confidence": "high", "note": ""}
+{"id": "B194", "answer": "C", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Tools, Including MCP Servers", "confidence": "high", "note": ""}
+{"id": "B195", "answer": "D", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#MCP servers", "confidence": "high", "note": ""}
+{"id": "B196", "answer": "B", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#MCP servers", "confidence": "high", "note": ""}
+{"id": "B197", "answer": "A", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#MCP servers", "confidence": "high", "note": ""}
+{"id": "B198", "answer": "C", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Publishing Agents to Channels", "confidence": "high", "note": ""}
+{"id": "B199", "answer": "D", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Publishing Agents to Channels", "confidence": "high", "note": ""}
+{"id": "B200", "answer": "Yes,Yes,No", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Knowledge Sources", "confidence": "high", "note": ""}
+{"id": "B201", "answer": "Yes,Yes,No", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Tools, Including MCP Servers", "confidence": "high", "note": "Day 8 says a blocked connector cannot be added as a tool (does not specifically say 'hide from the list')."}
+{"id": "B202", "answer": "No,Yes,Yes", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#MCP servers", "confidence": "high", "note": ""}
+{"id": "B203", "answer": "No,Yes,Yes", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Publishing Agents to Channels", "confidence": "high", "note": ""}
+{"id": "B204", "answer": "No,Yes,Yes", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Use Cases for Agents", "confidence": "high", "note": "Statement 1 is also contradicted in What an Agent Is."}
+{"id": "B205", "answer": "No,Yes,Yes", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#What an Agent Is", "confidence": "high", "note": ""}
+{"id": "B206", "answer": "Prebuilt connector | Agent flow | Prompt | Computer use", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Tools, Including MCP Servers", "confidence": "high", "note": ""}
+{"id": "B207", "answer": "Public website | SharePoint | Dataverse", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Knowledge Sources", "confidence": "high", "note": ""}
+{"id": "B208", "answer": "Authenticate with Microsoft | No authentication | Authenticate manually", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Publishing Agents to Channels", "confidence": "high", "note": ""}
+{"id": "B209", "answer": "Microsoft Teams and Microsoft Copilot | Demo website | Custom website", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Publishing Agents to Channels", "confidence": "high", "note": ""}
+{"id": "B210", "answer": "D,E", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Tools, Including MCP Servers", "confidence": "high", "note": ""}
+{"id": "B211", "answer": "B,C", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Knowledge Sources", "confidence": "high", "note": ""}
+{"id": "B212", "answer": "A,C", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#MCP servers", "confidence": "high", "note": ""}
+{"id": "B213", "answer": "Instructions | Knowledge | Tools | Channels", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#What an Agent Is", "confidence": "high", "note": ""}
+{"id": "B214", "answer": "Describe the agent and write its instructions | Add the IT knowledge base as knowledge | Add a tool that creates a support request | Test the agent in the test pane", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#What an Agent Is", "confidence": "high", "note": "Day 8 presents the setup order as instructions, knowledge, and tools, then testing in the test pane."}
+{"id": "B215", "answer": "Conversational agent | Autonomous agent | Conversational agent | Autonomous agent", "basis": "module", "where": "review/006/modules/PL-900_Day8_Study_Material_Solution.md#Use Cases for Agents", "confidence": "high", "note": ""}
+{"id": "B216", "answer": "A", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": ""}
+{"id": "B217", "answer": "B", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": ""}
+{"id": "B218", "answer": "D", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": ""}
+{"id": "B219", "answer": "C", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": ""}
+{"id": "B220", "answer": "A", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Adoption across many agents", "confidence": "high", "note": ""}
+{"id": "B221", "answer": "B", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Deeper telemetry with Application Insights", "confidence": "high", "note": ""}
+{"id": "B222", "answer": "A", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Managing Agents: Monitoring and Evaluation", "confidence": "high", "note": ""}
+{"id": "B223", "answer": "C", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Results", "confidence": "high", "note": "Also illustrated in Why evaluation matters."}
+{"id": "B224", "answer": "D", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Test methods", "confidence": "high", "note": ""}
+{"id": "B225", "answer": "B", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Results", "confidence": "high", "note": "Stated under Testing refusals."}
+{"id": "B226", "answer": "B", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Test cases and test sets", "confidence": "high", "note": "Day 9 says a test set holds up to 100 test cases without specifying 'single-response evaluation'."}
+{"id": "B227", "answer": "Yes,No,Yes", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": ""}
+{"id": "B228", "answer": "Yes,Yes,No", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": ""}
+{"id": "B229", "answer": "Yes,Yes,No", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Results", "confidence": "high", "note": ""}
+{"id": "B230", "answer": "Yes,Yes,No", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Results", "confidence": "high", "note": ""}
+{"id": "B231", "answer": "Yes,No,Yes", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Test cases and test sets", "confidence": "high", "note": ""}
+{"id": "B232", "answer": "Tool use | Content safety | Keyword match", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Test methods", "confidence": "high", "note": ""}
+{"id": "B233", "answer": "Effectiveness | Use | Themes", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": ""}
+{"id": "B234", "answer": "Analytics Viewer | Bot Transcript Viewer", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": "Bot Transcript Viewer is also covered in Conversation transcripts."}
+{"id": "B235", "answer": "Pass | Invalid", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Results", "confidence": "high", "note": ""}
+{"id": "B236", "answer": "A,B", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Monitor page", "confidence": "high", "note": ""}
+{"id": "B237", "answer": "C,D", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Test methods", "confidence": "high", "note": ""}
+{"id": "B238", "answer": "B,C", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Results", "confidence": "high", "note": ""}
+{"id": "B239", "answer": "Envision and design | Build | Evaluate | Deploy | Monitor and improve", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#The Agent Life Cycle", "confidence": "high", "note": ""}
+{"id": "B240", "answer": "Test pane | Evaluation | Monitor page", "basis": "module", "where": "review/006/modules/PL-900_Day9_Study_Material_Solution.md#Agent Evaluation", "confidence": "high", "note": "Directly matches the Exam Trap at the end of Agent Evaluation."}
