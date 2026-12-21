@@ -1,0 +1,240 @@
+{"id": "B1", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Power Pages: Websites erstellen", "confidence": "high", "note": ""}
+{"id": "B2", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Power Apps: Anwendungen erstellen", "confidence": "high", "note": ""}
+{"id": "B3", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Power Automate: Prozesse automatisieren", "confidence": "high", "note": ""}
+{"id": "B4", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Microsoft Dataverse: Geschäftsdaten organisieren", "confidence": "high", "note": ""}
+{"id": "B5", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Konnektoren: Dienste und Daten integrieren", "confidence": "high", "note": ""}
+{"id": "B6", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Konnektoren: Dienste und Daten integrieren", "confidence": "high", "note": ""}
+{"id": "B7", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Konnektoren: Dienste und Daten integrieren", "confidence": "high", "note": ""}
+{"id": "B8", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Copilot und generative KI in Power Platform", "confidence": "high", "note": ""}
+{"id": "B9", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Copilot Studio: Agenten erstellen", "confidence": "high", "note": ""}
+{"id": "B10", "answer": "Nein,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Was Power Platform ist", "confidence": "high", "note": ""}
+{"id": "B11", "answer": "Ja,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Power Pages: Websites erstellen", "confidence": "high", "note": ""}
+{"id": "B12", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Konnektoren: Dienste und Daten integrieren", "confidence": "high", "note": ""}
+{"id": "B13", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Copilot und generative KI in Power Platform", "confidence": "high", "note": ""}
+{"id": "B14", "answer": "Power Pages | Power Automate | Copilot Studio", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Alles zusammen", "confidence": "high", "note": ""}
+{"id": "B15", "answer": "Standard | Premium | benutzerdefiniert", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Konnektoren: Dienste und Daten integrieren", "confidence": "high", "note": ""}
+{"id": "B16", "answer": "Automatisierter Cloud-Flow | Geplanter Cloud-Flow | Desktop-Flow", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Power Automate: Prozesse automatisieren", "confidence": "high", "note": ""}
+{"id": "B17", "answer": "A,C", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Copilot und generative KI in Power Platform", "confidence": "high", "note": ""}
+{"id": "B18", "answer": "B,E", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Copilot Studio: Agenten erstellen", "confidence": "high", "note": ""}
+{"id": "B19", "answer": "Produkt | Gemeinsame Funktion | Produkt | Gemeinsame Funktion", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Was Power Platform ist", "confidence": "high", "note": ""}
+{"id": "B20", "answer": "Vorgefertigter Konnektor | Benutzerdefinierter Konnektor | Lokales Datengateway | Premium-Lizenz", "basis": "module", "where": "review/009/modules/PL-900_Day1_Study_Material_Solution.md#Konnektoren: Dienste und Daten integrieren", "confidence": "high", "note": ""}
+{"id": "B21", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Herkömmliche Datenbanken und Dataverse", "confidence": "high", "note": ""}
+{"id": "B22", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Herkömmliche Datenbanken und Dataverse", "confidence": "high", "note": ""}
+{"id": "B23", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Tabellen", "confidence": "high", "note": ""}
+{"id": "B24", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Tabellen", "confidence": "high", "note": ""}
+{"id": "B25", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Tabellen", "confidence": "high", "note": ""}
+{"id": "B26", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Beziehungen", "confidence": "high", "note": ""}
+{"id": "B27", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Beziehungen", "confidence": "high", "note": ""}
+{"id": "B28", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Beziehungen", "confidence": "high", "note": ""}
+{"id": "B29", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Formulare und Ansichten", "confidence": "high", "note": ""}
+{"id": "B30", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Formulare und Ansichten", "confidence": "high", "note": ""}
+{"id": "B31", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Formulare und Ansichten", "confidence": "high", "note": ""}
+{"id": "B32", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Geschäftslogik in Dataverse", "confidence": "high", "note": ""}
+{"id": "B33", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Power Fx", "confidence": "high", "note": ""}
+{"id": "B34", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Herkömmliche Datenbanken und Dataverse", "confidence": "high", "note": ""}
+{"id": "B35", "answer": "Ja,Nein,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Spalten", "confidence": "high", "note": ""}
+{"id": "B36", "answer": "Ja,Nein,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Beziehungen", "confidence": "high", "note": ""}
+{"id": "B37", "answer": "Nein,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Formulare und Ansichten", "confidence": "high", "note": ""}
+{"id": "B38", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#KI zum Erstellen und Bearbeiten von Tabellen nutzen", "confidence": "high", "note": ""}
+{"id": "B39", "answer": "Elastisch | Aktivität | Virtuell", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Tabellen", "confidence": "high", "note": ""}
+{"id": "B40", "answer": "Geschäftsregel | Formelspalte | Geschäftsprozessflow", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Geschäftslogik in Dataverse", "confidence": "high", "note": ""}
+{"id": "B41", "answer": "Hauptformular | Kartenformular", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Formulare und Ansichten", "confidence": "high", "note": ""}
+{"id": "B42", "answer": "Excel | Formelspalten", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Power Fx", "confidence": "high", "note": ""}
+{"id": "B43", "answer": "A,C", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Geschäftslogik in Dataverse", "confidence": "high", "note": ""}
+{"id": "B44", "answer": "B,E", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Tabellen", "confidence": "high", "note": ""}
+{"id": "B45", "answer": "B,D", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Beziehungen", "confidence": "high", "note": ""}
+{"id": "B46", "answer": "Die Daten beschreiben, die die Tabelle enthalten soll | Die vorgeschlagenen Spalten, Datentypen und Beispielzeilen prüfen | Den Entwurf mit weiteren Prompts verfeinern | Die Tabelle speichern", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#KI zum Erstellen und Bearbeiten von Tabellen nutzen", "confidence": "high", "note": ""}
+{"id": "B47", "answer": "Im Besitz von Benutzer oder Team | Im Besitz der Organisation | Aktivität | Virtuell", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Tabellen", "confidence": "high", "note": ""}
+{"id": "B48", "answer": "Öffentliche Ansicht | Persönliche Ansicht | Ansicht Suche | Ansicht Zugeordnet", "basis": "module", "where": "review/009/modules/PL-900_Day2_Study_Material_Solution.md#Formulare und Ansichten", "confidence": "high", "note": ""}
+{"id": "B49", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Umgebungen", "confidence": "high", "note": ""}
+{"id": "B50", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Umgebungen", "confidence": "high", "note": ""}
+{"id": "B51", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Umgebungen", "confidence": "high", "note": ""}
+{"id": "B52", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Sicherheitsrollen", "confidence": "high", "note": ""}
+{"id": "B53", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Sicherheitsrollen", "confidence": "high", "note": ""}
+{"id": "B54", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Sicherheitsrollen", "confidence": "high", "note": ""}
+{"id": "B55", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Zugriff auf Zeilen und Spalten", "confidence": "high", "note": ""}
+{"id": "B56", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Zugriff auf Zeilen und Spalten", "confidence": "high", "note": ""}
+{"id": "B57", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Datenrichtlinien", "confidence": "high", "note": ""}
+{"id": "B58", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Datenrichtlinien", "confidence": "high", "note": ""}
+{"id": "B59", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Datenschutz", "confidence": "high", "note": ""}
+{"id": "B60", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Anwendungslebenszyklusverwaltung mit Pipelines", "confidence": "high", "note": ""}
+{"id": "B61", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Umgebungen", "confidence": "high", "note": ""}
+{"id": "B62", "answer": "Ja,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Unternehmenseinheiten und Teams", "confidence": "high", "note": ""}
+{"id": "B63", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Unternehmenseinheiten und Teams", "confidence": "high", "note": ""}
+{"id": "B64", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Datenrichtlinien", "confidence": "high", "note": ""}
+{"id": "B65", "answer": "Ja,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Barrierefreiheit", "confidence": "high", "note": ""}
+{"id": "B66", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Anwendungslebenszyklusverwaltung mit Pipelines", "confidence": "high", "note": ""}
+{"id": "B67", "answer": "Testumgebung (Trial) | Entwicklerumgebung | Standardumgebung", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Umgebungen", "confidence": "high", "note": ""}
+{"id": "B68", "answer": "Zuweisen | Teilen | Anfügen", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Sicherheitsrollen", "confidence": "high", "note": "Day 3 uses 'Teilen (Share)' rather than 'Freigeben'."}
+{"id": "B69", "answer": "Monitor im Admin Center | Dataverse-Analyse | Sicherheitsübersicht", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Überwachung und Analyse", "confidence": "high", "note": ""}
+{"id": "B70", "answer": "einer nicht verwalteten Lösung | eine verwaltete Lösung", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Anwendungslebenszyklusverwaltung mit Pipelines", "confidence": "high", "note": ""}
+{"id": "B71", "answer": "B,C", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Überwachung und Analyse", "confidence": "high", "note": ""}
+{"id": "B72", "answer": "A,C", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Umgebungen", "confidence": "high", "note": ""}
+{"id": "B73", "answer": "A,B", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Datenschutz", "confidence": "high", "note": ""}
+{"id": "B74", "answer": "Die Erstellerin ändert die nicht verwaltete Lösung in der Entwicklung | Die Erstellerin startet die Bereitstellung | Die verwaltete Lösung wird im Test bereitgestellt | Nach der Genehmigung wird dieselbe Lösung in der Produktion bereitgestellt", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Anwendungslebenszyklusverwaltung mit Pipelines", "confidence": "high", "note": ""}
+{"id": "B75", "answer": "Authentifizierung mit Microsoft Entra ID | Lizenz | Umgebung | Sicherheitsrolle | Sicherheit auf Spaltenebene", "basis": "module", "where": "review/009/modules/PL-900_Day3_Study_Material_Solution.md#Das Sicherheitsmodell von Power Platform", "confidence": "high", "note": ""}
+{"id": "B76", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Canvas-Apps", "confidence": "high", "note": ""}
+{"id": "B77", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B78", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Code-Apps", "confidence": "high", "note": ""}
+{"id": "B79", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Pläne und Plan-Agenten", "confidence": "high", "note": ""}
+{"id": "B80", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Pläne und Plan-Agenten", "confidence": "high", "note": ""}
+{"id": "B81", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B82", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B83", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B84", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Code-Apps", "confidence": "high", "note": ""}
+{"id": "B85", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Code-Apps", "confidence": "high", "note": ""}
+{"id": "B86", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B87", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Canvas-Apps", "confidence": "high", "note": ""}
+{"id": "B88", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Canvas-Apps", "confidence": "high", "note": ""}
+{"id": "B89", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Pläne und Plan-Agenten", "confidence": "high", "note": ""}
+{"id": "B90", "answer": "Nein,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Canvas-Apps", "confidence": "high", "note": ""}
+{"id": "B91", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B92", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Code-Apps", "confidence": "high", "note": ""}
+{"id": "B93", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Pläne und Plan-Agenten", "confidence": "high", "note": ""}
+{"id": "B94", "answer": "Ja,Nein,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Wichtige Konzepte zur Wiederholung", "confidence": "high", "note": ""}
+{"id": "B95", "answer": "Ja,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Code-Apps", "confidence": "high", "note": ""}
+{"id": "B96", "answer": "Canvas-App | Modellgesteuerte App | Code-App | Plan", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Den passenden App-Typ wählen", "confidence": "high", "note": ""}
+{"id": "B97", "answer": "Anforderungsagent | Datenagent | Lösungsagent", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Pläne und Plan-Agenten", "confidence": "high", "note": ""}
+{"id": "B98", "answer": "Dataverse | Geschäftsprozessflows", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B99", "answer": "professionellen Entwicklern | der Power Platform CLI", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Code-Apps", "confidence": "high", "note": ""}
+{"id": "B100", "answer": "A,E", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Canvas-Apps", "confidence": "high", "note": ""}
+{"id": "B101", "answer": "D,E", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Pläne und Plan-Agenten", "confidence": "high", "note": ""}
+{"id": "B102", "answer": "B,C", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B103", "answer": "Formular | Ansicht | Dashboard | Geschäftsprozessflow", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Modellgesteuerte Apps", "confidence": "high", "note": ""}
+{"id": "B104", "answer": "Das Geschäftsproblem beschreiben | Der Anforderungsagent listet Rollen und Anforderungen auf | Der Datenagent schlägt Tabellen vor | Der Lösungsagent schlägt Apps, Flows und Agenten vor", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Pläne und Plan-Agenten", "confidence": "high", "note": ""}
+{"id": "B105", "answer": "Canvas-App | Modellgesteuerte App | Code-App", "basis": "module", "where": "review/009/modules/PL-900_Day4_Study_Material_Solution.md#Wichtige Konzepte zur Wiederholung", "confidence": "high", "note": ""}
+{"id": "B106", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine Canvas-App erstellen", "confidence": "high", "note": ""}
+{"id": "B107", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine Canvas-App erstellen", "confidence": "high", "note": ""}
+{"id": "B108", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine Canvas-App erstellen", "confidence": "high", "note": ""}
+{"id": "B109", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine modellgesteuerte App erstellen", "confidence": "high", "note": ""}
+{"id": "B110", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine modellgesteuerte App erstellen", "confidence": "high", "note": ""}
+{"id": "B111", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#KI-gestützte Apps mit der neuen Vibe-Erfahrung erstellen", "confidence": "high", "note": ""}
+{"id": "B112", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#KI-gestützte Apps mit der neuen Vibe-Erfahrung erstellen", "confidence": "high", "note": ""}
+{"id": "B113", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Verantwortungsvoll mit KI-erzeugten Apps arbeiten", "confidence": "high", "note": ""}
+{"id": "B114", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Verantwortungsvoll mit KI-erzeugten Apps arbeiten", "confidence": "high", "note": ""}
+{"id": "B115", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Verantwortungsvoll mit KI-erzeugten Apps arbeiten", "confidence": "high", "note": ""}
+{"id": "B116", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine Canvas-App erstellen", "confidence": "high", "note": ""}
+{"id": "B117", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine Canvas-App erstellen", "confidence": "high", "note": ""}
+{"id": "B118", "answer": "Ja,Nein,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine modellgesteuerte App erstellen", "confidence": "high", "note": ""}
+{"id": "B119", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#KI-gestützte Apps mit der neuen Vibe-Erfahrung erstellen", "confidence": "high", "note": ""}
+{"id": "B120", "answer": "Ja,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Verantwortungsvoll mit KI-erzeugten Apps arbeiten", "confidence": "high", "note": ""}
+{"id": "B121", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#KI-gestützte Apps mit der neuen Vibe-Erfahrung erstellen", "confidence": "high", "note": ""}
+{"id": "B122", "answer": "Bildschirme zum Durchsuchen und Bearbeiten von Zeilen | Formulare, Ansichten und Navigation", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine modellgesteuerte App erstellen", "confidence": "high", "note": ""}
+{"id": "B123", "answer": "Planmodus | Prompt verbessern | Diktat", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#KI-gestützte Apps mit der neuen Vibe-Erfahrung erstellen", "confidence": "high", "note": ""}
+{"id": "B124", "answer": "Power Apps Studio mit dem Copilot-Bereich | App-Designer für modellgesteuerte Apps", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine modellgesteuerte App erstellen", "confidence": "high", "note": ""}
+{"id": "B125", "answer": "zum Testen erfunden | Dataverse", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine Canvas-App erstellen", "confidence": "high", "note": ""}
+{"id": "B126", "answer": "A,D", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Apps mit KI in Power Apps erstellen", "confidence": "high", "note": ""}
+{"id": "B127", "answer": "C,E", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Verantwortungsvoll mit KI-erzeugten Apps arbeiten", "confidence": "high", "note": ""}
+{"id": "B128", "answer": "Die App beschreiben | Die vorgeschlagenen Tabellen im Gespräch verfeinern | Die erzeugte App speichern und öffnen | Die App in Power Apps Studio verbessern", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine Canvas-App erstellen", "confidence": "high", "note": ""}
+{"id": "B129", "answer": "Die App in zwei Sätzen beschreiben | Den Plan im Planmodus prüfen | Den Plan genehmigen, damit die KI die App baut | Eine Änderung anfordern, etwa überfällige Elemente hervorzuheben", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#KI-gestützte Apps mit der neuen Vibe-Erfahrung erstellen", "confidence": "high", "note": ""}
+{"id": "B130", "answer": "Tabellen, Spalten und Beziehungen | Formulare, Ansichten und Navigation | Eine generative Seite", "basis": "module", "where": "review/009/modules/PL-900_Day5_Study_Material_Solution.md#Mit KI eine modellgesteuerte App erstellen", "confidence": "high", "note": ""}
+{"id": "B131", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Cloud-Flows und Desktop-Flows", "confidence": "high", "note": ""}
+{"id": "B132", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Desktop-Flows", "confidence": "high", "note": ""}
+{"id": "B133", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Cloud- und Desktop-Flows zusammen", "confidence": "high", "note": ""}
+{"id": "B134", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Genehmigungen", "confidence": "high", "note": ""}
+{"id": "B135", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Genehmigungen", "confidence": "high", "note": ""}
+{"id": "B136", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Genehmigungen", "confidence": "high", "note": ""}
+{"id": "B137", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Genehmigungen", "confidence": "high", "note": ""}
+{"id": "B138", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Microsoft Forms", "confidence": "high", "note": ""}
+{"id": "B139", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Microsoft Forms", "confidence": "high", "note": ""}
+{"id": "B140", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Dokumentautomatisierung", "confidence": "high", "note": ""}
+{"id": "B141", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Dokumentautomatisierung", "confidence": "high", "note": ""}
+{"id": "B142", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#SharePoint", "confidence": "high", "note": ""}
+{"id": "B143", "answer": "Nein,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Cloud-Flows und Desktop-Flows", "confidence": "high", "note": ""}
+{"id": "B144", "answer": "Ja,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Desktop-Flows", "confidence": "high", "note": ""}
+{"id": "B145", "answer": "Ja,Nein,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Genehmigungen", "confidence": "high", "note": ""}
+{"id": "B146", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Microsoft Teams", "confidence": "high", "note": ""}
+{"id": "B147", "answer": "Nein,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#SharePoint", "confidence": "high", "note": ""}
+{"id": "B148", "answer": "Nein,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Dokumentautomatisierung", "confidence": "high", "note": ""}
+{"id": "B149", "answer": "Jeder muss genehmigen | Zuerst antworten | Sequenziell | Benutzerdefinierte Antworten", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Genehmigungen", "confidence": "high", "note": ""}
+{"id": "B150", "answer": "Automatisierter Cloud-Flow | Sofortiger Cloud-Flow | Geplanter Cloud-Flow", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Arten von Cloud-Flows", "confidence": "high", "note": ""}
+{"id": "B151", "answer": "Wenn eine neue E-Mail eintrifft (V3) | Senden einer E-Mail (V2)", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Outlook", "confidence": "high", "note": ""}
+{"id": "B152", "answer": "Beaufsichtigt | Unbeaufsichtigt", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Desktop-Flows", "confidence": "high", "note": ""}
+{"id": "B153", "answer": "B,E", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Desktop-Flows", "confidence": "high", "note": ""}
+{"id": "B154", "answer": "B,E", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Microsoft Forms", "confidence": "high", "note": ""}
+{"id": "B155", "answer": "A,B", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Häufige Anwendungsfälle", "confidence": "high", "note": ""}
+{"id": "B156", "answer": "Ein Dokumentverarbeitungsmodell mit Beispielrechnungen trainieren | Die Aktion „Dokumente verarbeiten“ zu einem Cloud-Flow hinzufügen | Mit den extrahierten Werten eine Genehmigung starten | Nach der Genehmigung den Verbindlichkeitseintrag anlegen", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Dokumentautomatisierung", "confidence": "high", "note": ""}
+{"id": "B157", "answer": "Microsoft Forms | Office 365 Outlook | SharePoint | Microsoft Teams", "basis": "module", "where": "review/009/modules/PL-900_Day6_Study_Material_Solution.md#Häufige Anwendungsfälle", "confidence": "high", "note": ""}
+{"id": "B158", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Trigger", "confidence": "high", "note": ""}
+{"id": "B159", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Trigger", "confidence": "high", "note": ""}
+{"id": "B160", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Trigger", "confidence": "high", "note": ""}
+{"id": "B161", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Trigger", "confidence": "high", "note": ""}
+{"id": "B162", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Logik in einem Flow", "confidence": "high", "note": ""}
+{"id": "B163", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Logik in einem Flow", "confidence": "high", "note": ""}
+{"id": "B164", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Testen und Fehler beheben", "confidence": "high", "note": ""}
+{"id": "B165", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Aufbau eines Cloud-Flows", "confidence": "high", "note": ""}
+{"id": "B166", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Aufbau eines Cloud-Flows", "confidence": "high", "note": ""}
+{"id": "B167", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Cloud-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B168", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Cloud-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B169", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Desktop-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B170", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Desktop-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B171", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Aktionen", "confidence": "high", "note": ""}
+{"id": "B172", "answer": "Ja,Nein,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Trigger", "confidence": "high", "note": ""}
+{"id": "B173", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Cloud-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B174", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Desktop-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B175", "answer": "Ja,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Testen und Fehler beheben", "confidence": "high", "note": ""}
+{"id": "B176", "answer": "Auf jedes anwenden | Switch | Ausführen bis", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Logik in einem Flow", "confidence": "high", "note": ""}
+{"id": "B177", "answer": "Wenn eine neue E-Mail eintrifft (V3) | Einen Flow manuell auslösen | Serie", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Trigger", "confidence": "high", "note": ""}
+{"id": "B178", "answer": "Verbindung | Dynamischer Inhalt | Ausdruck", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Aufbau eines Cloud-Flows", "confidence": "high", "note": ""}
+{"id": "B179", "answer": "Copilot in Power Automate für Desktop | Copilot in Cloud-Flows", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Desktop-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B180", "answer": "A,C", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Aktionen", "confidence": "high", "note": ""}
+{"id": "B181", "answer": "A,E", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Cloud-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B182", "answer": "B,C", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Desktop-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B183", "answer": "Die Automatisierung in normaler Sprache beschreiben | Den vorgeschlagenen Flow im Gespräch verfeinern | Den Flow erstellen und im Designer öffnen | Die Verbindungen prüfen und den Flow testen", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Cloud-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B184", "answer": "Copilot die Aufgabe beschreiben | Den Aufzeichnungsplatzhalter für die Anmeldung auf der Website ergänzen | Den Flow im beaufsichtigten Modus testen | Den Flow unbeaufsichtigt nach Zeitplan laufen lassen", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Mit KI Desktop-Flows erstellen und ändern", "confidence": "high", "note": ""}
+{"id": "B185", "answer": "Automatisiert | Sofortig | Geplant | HTTP-Anforderung", "basis": "module", "where": "review/009/modules/PL-900_Day7_Study_Material_Solution.md#Konnektor-Trigger", "confidence": "high", "note": ""}
+{"id": "B186", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Anwendungsfälle für Agenten", "confidence": "high", "note": ""}
+{"id": "B187", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Anwendungsfälle für Agenten", "confidence": "high", "note": ""}
+{"id": "B188", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Was ein Agent ist", "confidence": "high", "note": ""}
+{"id": "B189", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Was ein Agent ist", "confidence": "high", "note": ""}
+{"id": "B190", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Was ein Agent ist", "confidence": "high", "note": ""}
+{"id": "B191", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Wissensquellen", "confidence": "high", "note": ""}
+{"id": "B192", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#MCP-Server", "confidence": "high", "note": ""}
+{"id": "B193", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Tools, einschließlich MCP-Server", "confidence": "high", "note": ""}
+{"id": "B194", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Tools, einschließlich MCP-Server", "confidence": "high", "note": ""}
+{"id": "B195", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#MCP-Server", "confidence": "high", "note": ""}
+{"id": "B196", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#MCP-Server", "confidence": "high", "note": ""}
+{"id": "B197", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#MCP-Server", "confidence": "high", "note": ""}
+{"id": "B198", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Agenten in Kanälen veröffentlichen", "confidence": "high", "note": ""}
+{"id": "B199", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Agenten in Kanälen veröffentlichen", "confidence": "high", "note": ""}
+{"id": "B200", "answer": "Nein,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Wissensquellen", "confidence": "high", "note": ""}
+{"id": "B201", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Tools, einschließlich MCP-Server", "confidence": "high", "note": ""}
+{"id": "B202", "answer": "Nein,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#MCP-Server", "confidence": "high", "note": ""}
+{"id": "B203", "answer": "Nein,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Agenten in Kanälen veröffentlichen", "confidence": "high", "note": ""}
+{"id": "B204", "answer": "Nein,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Anwendungsfälle für Agenten", "confidence": "high", "note": ""}
+{"id": "B205", "answer": "Ja,Ja,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Was ein Agent ist", "confidence": "high", "note": ""}
+{"id": "B206", "answer": "Vorgefertigter Konnektor | Agent-Flow | Prompt | Computerverwendung", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Tools, einschließlich MCP-Server", "confidence": "high", "note": ""}
+{"id": "B207", "answer": "Öffentliche Website | SharePoint | Dataverse", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Wissensquellen", "confidence": "high", "note": ""}
+{"id": "B208", "answer": "Mit Microsoft authentifizieren | Keine Authentifizierung | Manuell authentifizieren", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Agenten in Kanälen veröffentlichen", "confidence": "high", "note": ""}
+{"id": "B209", "answer": "Microsoft Teams und Microsoft Copilot | Demo-Website | Benutzerdefinierte Website", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Agenten in Kanälen veröffentlichen", "confidence": "high", "note": ""}
+{"id": "B210", "answer": "D,E", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Tools, einschließlich MCP-Server", "confidence": "high", "note": ""}
+{"id": "B211", "answer": "B,C", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Wissensquellen", "confidence": "high", "note": ""}
+{"id": "B212", "answer": "A,C", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#MCP-Server", "confidence": "high", "note": ""}
+{"id": "B213", "answer": "Anweisungen | Wissen | Tools | Kanäle", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Was ein Agent ist", "confidence": "high", "note": ""}
+{"id": "B214", "answer": "Den Agenten beschreiben und seine Anweisungen schreiben | Die IT-Wissensdatenbank als Wissen hinzufügen | Ein Tool hinzufügen, das eine Supportanfrage anlegt | Den Agenten im Testbereich testen", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Was ein Agent ist", "confidence": "high", "note": ""}
+{"id": "B215", "answer": "Konversationsagent | Autonomer Agent | Konversationsagent | Autonomer Agent", "basis": "module", "where": "review/009/modules/PL-900_Day8_Study_Material_Solution.md#Anwendungsfälle für Agenten", "confidence": "high", "note": ""}
+{"id": "B216", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B217", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B218", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B219", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B220", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Akzeptanz über viele Agenten hinweg", "confidence": "high", "note": ""}
+{"id": "B221", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Tiefere Telemetrie mit Application Insights", "confidence": "high", "note": ""}
+{"id": "B222", "answer": "A", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Agenten verwalten: Überwachung und Auswertung", "confidence": "high", "note": ""}
+{"id": "B223", "answer": "C", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Ergebnisse", "confidence": "high", "note": ""}
+{"id": "B224", "answer": "D", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Testmethoden", "confidence": "high", "note": ""}
+{"id": "B225", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Ergebnisse", "confidence": "high", "note": ""}
+{"id": "B226", "answer": "B", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Testfälle und Testsätze", "confidence": "high", "note": ""}
+{"id": "B227", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B228", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B229", "answer": "Ja,Nein,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Ergebnisse", "confidence": "high", "note": ""}
+{"id": "B230", "answer": "Ja,Ja,Nein", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Ergebnisse", "confidence": "high", "note": ""}
+{"id": "B231", "answer": "Ja,Nein,Ja", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Testfälle und Testsätze", "confidence": "high", "note": ""}
+{"id": "B232", "answer": "Toolverwendung | Inhaltssicherheit | Schlüsselwortabgleich", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Testmethoden", "confidence": "high", "note": ""}
+{"id": "B233", "answer": "Effektivität | Nutzung | Themen", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B234", "answer": "Analytics Viewer | Bot Transcript Viewer", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B235", "answer": "Bestanden | Ungültig", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Ergebnisse", "confidence": "high", "note": ""}
+{"id": "B236", "answer": "A,B", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Die Monitor-Seite", "confidence": "high", "note": ""}
+{"id": "B237", "answer": "C,D", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Testmethoden", "confidence": "high", "note": ""}
+{"id": "B238", "answer": "B,C", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Ergebnisse", "confidence": "high", "note": ""}
+{"id": "B239", "answer": "Vorstellen und entwerfen | Bauen | Auswerten | Bereitstellen | Überwachen und verbessern", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Der Lebenszyklus eines Agenten", "confidence": "high", "note": ""}
+{"id": "B240", "answer": "Testbereich | Auswertung | Monitor-Seite", "basis": "module", "where": "review/009/modules/PL-900_Day9_Study_Material_Solution.md#Agentauswertung", "confidence": "high", "note": ""}
